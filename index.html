@@ -9,6 +9,25 @@
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
+  <!-- Meta Pixel -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1263049232641635');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1263049232641635&ev=PageView&noscript=1"/>
+  </noscript>
+  <!-- Fim Meta Pixel -->
+
   <style>
     *, *::before, *::after {
       box-sizing: border-box;
@@ -47,7 +66,6 @@
       gap: 0;
     }
 
-    /* ---- Left column ---- */
     .hero__content {
       display: flex;
       flex-direction: column;
@@ -97,7 +115,6 @@
       margin-top: 12px;
     }
 
-    /* ---- Right column (image) ---- */
     .hero__image-wrap {
       display: flex;
       align-items: flex-end;
@@ -113,7 +130,7 @@
     }
 
     /* ============================================================
-       SHARED BUTTON
+       BOTÃO
     ============================================================ */
     .btn {
       display: inline-flex;
@@ -149,7 +166,7 @@
     }
 
     /* ============================================================
-       SEPARATOR
+       SEPARADOR
     ============================================================ */
     .separator {
       width: 100%;
@@ -220,7 +237,6 @@
       color: #ffffff;
     }
 
-    /* ---- Icon list ---- */
     .icon-list {
       display: flex;
       flex-direction: row;
@@ -259,12 +275,6 @@
       gap: 20px;
     }
 
-    .footer__logo-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
     .footer__logo-row img {
       height: 48px;
       display: block;
@@ -283,17 +293,14 @@
     ============================================================ */
     @media (max-width: 767px) {
 
-      /* Hero: empilha imagem em cima, texto embaixo */
       .hero {
         padding: 0 0 32px;
       }
 
       .hero__inner {
         grid-template-columns: 1fr;
-        grid-template-rows: auto auto;
       }
 
-      /* Imagem vem primeiro */
       .hero__image-wrap {
         order: -1;
         justify-content: center;
@@ -310,7 +317,6 @@
         object-position: top center;
       }
 
-      /* Conteúdo centralizado */
       .hero__content {
         align-items: center;
         text-align: center;
@@ -336,7 +342,6 @@
         margin-bottom: 24px;
       }
 
-      /* Botão full-width no mobile */
       .btn {
         width: 100%;
         font-size: 17px;
@@ -349,7 +354,6 @@
         margin-top: 10px;
       }
 
-      /* CTA section */
       .cta {
         padding: 48px 20px;
       }
@@ -376,12 +380,10 @@
         margin-bottom: 28px;
       }
 
-      /* Icon list empilha em mobile pequeno */
       .icon-list {
         gap: 20px;
       }
 
-      /* Footer */
       .footer {
         padding: 28px 20px 24px;
         gap: 16px;
@@ -461,7 +463,12 @@
           descubra se você é apto para participar do
           <strong>MAIOR PROJETO DA COPA DO MUNDO!</strong>
         </p>
-        <a href="#" class="btn">PARTICIPAR DO PROJETO</a>
+        <a
+          href="https://smartico-dash.up.railway.app/track/b215d5e4-a406-450d-bc5f-f9687470105e/redirect?utm_campaign=bateu"
+          class="btn"
+          onclick="fbq('track', 'CompleteRegistration');">
+          PARTICIPAR DO PROJETO
+        </a>
         <p class="hero__subtext">1 minuto – Poucas perguntas</p>
       </div>
 
@@ -491,7 +498,12 @@
         participar do projeto. Sem pegadinha, o teste é gratuito, em poucos
         cliques você já recebe o seu <strong>ACESSO EXCLUSIVO!</strong>
       </p>
-      <a href="#" class="btn">COMEÇAR O TESTE</a>
+      <a
+        href="https://smartico-dash.up.railway.app/track/b215d5e4-a406-450d-bc5f-f9687470105e/redirect?utm_campaign=bateu"
+        class="btn"
+        onclick="fbq('track', 'CompleteRegistration');">
+        COMEÇAR O TESTE
+      </a>
       <ul class="icon-list">
         <li class="icon-list__item">
           <i class="fas fa-check" aria-hidden="true"></i>
